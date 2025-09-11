@@ -3,13 +3,18 @@
 import { Image } from 'astro:assets';
 import darkImage from "../assets/myimage.png"; 
 import lightImage from "../assets/myimage.png"; 
-const title = "I'm a game developer and a lifelong learner!";
-const body = "I have 2 years of professional experience in the game industry. I have collaborated with teams publishing indie titles. I currently studying game programming, willing to utilize the newest technology to bring the best expirence to players!"
+const title = "I'm a game developer exploring VR and AR.";
+const body = "I have 2 years of professional experience in the game industry, collaborating with teams to publish indie titles. Currently, I'm studying game programming with a focus on immersive technologies. My goal is to push the boundaries of VR and AR, creating innovative and memorable experiences for players."
 ---
 <section class="mb-12 bg-stone-100 dark:bg-slate-800">
     <div class="gap-8 items-center py-8 px-4 mx-auto max-w-screen-xl xl:gap-16 md:grid md:grid-cols-2 sm:py-16 lg:px-6">
-        <Image src={darkImage} class="w-full hidden dark:block" alt="A description of my image." />
-        <Image src={lightImage} class="w-full dark:hidden border-solid border-2" alt="A description of my image." />
+        <div class="h-96 overflow-hidden">
+  <Image
+    src={lightImage}
+    alt="A description of my image."
+    class="w-full h-full object-cover object-center dark:hidden border-solid border-2"
+  />
+</div>
         <!-- <img class="w-full dark:hidden border-solid border-2" src="https://flowbite.s3.amazonaws.com/blocks/marketing-ui/cta/cta-dashboard-mockup.svg" alt="dashboard image">
         <img class="w-full hidden dark:block" src="https://flowbite.s3.amazonaws.com/blocks/marketing-ui/cta/cta-dashboard-mockup-dark.svg" alt="dashboard image"> -->
         <div class="mt-4 md:mt-0">

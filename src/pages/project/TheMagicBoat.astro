@@ -1,0 +1,41 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+import HeaderSmall from "../../components/HeaderSmall.astro";
+import Video from "../../components/Video.astro";
+import Heading from "../../components/Heading.astro";
+import ProjectDetail from "../../components/ProjectDetail.astro";
+
+const title = "The Magic Boat";
+const image = "https://app.videas.fr/embed/media/881c3d86-b122-4b37-bf77-5178aa328e5d/?title=false&logo=false&thumbnail_duration=false&controls=false&autoplay=true&loop=true";
+const about = "The Magic Boat is an experimental XR game that blends AR and VR into a seamless fantasy adventure. Using only hand tracking—no controllers—players manipulate a magical bottle in AR to reshape its miniature ecosystem, then dive inside in VR to sail a paper boat through coral forests, whale graveyards, and ancient ruins. Built in Unity with Meta’s SDK, the project explores natural gesture-based interaction, smooth AR/VR transitions, and comfort-friendly locomotion, creating a poetic journey that bridges reality and imagination.​";
+const role = "Programmer";
+const teamSize = "2";
+const timeFrame = "2 months";
+const engine = "Unity";
+---
+
+<Layout title="The Magic Boat">
+  <div>
+    <ProjectDetail title ={title} image ={image} about={about} role={role} teamSize={teamSize} timeFrame={timeFrame} engine={engine}
+    />
+  </div>
+  <main>
+    <h1 class="font-bold tracking-tight mt-8 text-gray-900 dark:text-white sm:text-4xl">
+      Project Links</h1>
+      <div class=" flex text-gray-900 space-x-8">
+                <p class="mt-2 py-8">
+          <a href="https://drive.google.com/file/d/1ujvb2JZJoOFIp4pfENOzLyRSnFTxDJoD/view?usp=drive_link" class="text-red-400 font-bold hover:underline">
+            Development Report
+          </a>
+        </p>
+        <p class="mt-2 py-8">
+          <a href="https://github.com/Eisto123/The-Witch-of-Cibetan" class="text-red-400 font-bold hover:underline">
+            GitHub Repository
+          </a>
+        </p>
+      </div>
+  </main>
+</Layout>
+
+<style></style>

@@ -33,6 +33,14 @@
   ],
   "projects": [
     {
+      "projectTitle": "The Magic Boat",
+      "href": "../project/TheMagicBoat",
+      "about": "An XR fantasy exploration game that seamlessly switches between AR and VR. Players use hand tracking to sail a paper boat inside its world in VR, restoring balance by collecting eleme ntal stones.",
+      "type": "Unity, C#, XR, Hand Tracking, AR/VR",
+      "repo": "https://github.com/Eisto123/The_Magic_Boat",
+      "image": "https://i.postimg.cc/SsSxMvrN/9-11.gif"
+    },
+    {
       "projectTitle": "Puppy in Home",
       "href": "../project/PuppyInHome",
       "about": "Puppy in Home is a virtual reality (VR) game that blends puzzle solving with emotional storytelling",
