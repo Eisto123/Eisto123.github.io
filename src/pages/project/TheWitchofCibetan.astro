@@ -70,7 +70,7 @@ const engine = "Unity";
           <h2 class="text-2xl">Card System Overview</h2>
           <p>The spell-casting process involves multiple managers and follows a structured event flow. The <strong>CardManager</strong> handles cube pickups, recognizes element types, and instantiates cards into the <strong>CardDeck</strong>. Cards reference Scriptable Objects (SO) defining their image, type, and name.</p>
 
-          <img src="https://i.ibb.co/xqF6ZtL0/1739117648022.png" alt="technical flow chart" class="rounded-lg place-self-center object-cover pb-8">
+          <img src="/images/projects/the-witch-of-cibetan/1739117648022.png" alt="technical flow chart" class="rounded-lg place-self-center object-cover pb-8">
 
           
           <h2 class="text-2xl">Card Interactions</h2>
@@ -78,9 +78,9 @@ const engine = "Unity";
             Cards inherit from a base <strong>Card</strong> class that supports dragging, hovering, and clicking. Element cards cannot be dragged. Clicking an element card triggers the <strong>SynthesisManager</strong>, which, upon selecting two cards, synthesizes a spell card and adds it to the deck. Spell cards, unlike element cards, are draggable.
           </p>
           <div class="flex flex-col md:flex-row justify-center gap-4 items-stretch pb-8">
-            <img src="https://i.ibb.co/qYT4QSVM/1739118695517.png" alt="elementCard" class="rounded-lg place-self-center object-cover h-128">
-            <img src="https://i.ibb.co/Ndj00Tn3/1739117766459.png" alt="spell Card" class="rounded-lg place-self-center object-cover h-128">
-            <img src="https://i.ibb.co/99Sr5Mt5/1739117872514.png" alt="Synthesis" class="rounded-lg place-self-center object-cover h-128">
+            <img src="/images/projects/the-witch-of-cibetan/1739118695517.png" alt="elementCard" class="rounded-lg place-self-center object-cover h-128">
+            <img src="/images/projects/the-witch-of-cibetan/1739117766459.png" alt="spell Card" class="rounded-lg place-self-center object-cover h-128">
+            <img src="/images/projects/the-witch-of-cibetan/1739117872514.png" alt="Synthesis" class="rounded-lg place-self-center object-cover h-128">
           </div>
           
           
@@ -88,13 +88,13 @@ const engine = "Unity";
           <p class="mt-2 pb-2">
             Dragging a spell card to a certain height triggers the <strong>CastSpellEvent</strong>, handled by the <strong>CastSpellManager</strong>. Depending on the spell type (Skill Shot, Range Skill, Self Skill), a corresponding skill indicator appears. Releasing the mouse spawns the spell prefab at the cursor’s position.
           </p>
-          <img src="https://i.ibb.co/G4RhNGcT/1739118816718.png" alt="skillshot" class="rounded-lg place-self-center object-cover pb-8">
+          <img src="/images/projects/the-witch-of-cibetan/1739118816718.png" alt="skillshot" class="rounded-lg place-self-center object-cover pb-8">
           
           <h2 class="text-2xl">Enemy Interaction</h2>
           <p class="mt-2 pb-2">
             Spells interact with enemies’ <strong>RigidBody</strong>, stunning them and applying force based on spell power. Enemies move using <code>AddForce</code> and inherit from a base <strong>Enemy</strong> class that handles stun, pushback, and player attacks. Boss enemies use a state machine with three phases: <strong>Dashing</strong> (quick attack), <strong>Slaying</strong> (continuous melee), and <strong>Shooting</strong> (ranged attacks).
           </p>
-          <img src="https://i.ibb.co/MyPKn29g/1739118956316.png" alt="slay stage" class="rounded-lg place-self-center object-cover pb-8">
+          <img src="/images/projects/the-witch-of-cibetan/1739118956316.png" alt="slay stage" class="rounded-lg place-self-center object-cover pb-8">
         
 
           <h2 class="text-2xl">Player Feedback</h2>
@@ -102,8 +102,8 @@ const engine = "Unity";
             Spells feature particle effects, screen shake, and sound effects to enhance impact. The goal is to provide instant and dramatic feedback for an engaging experience.
           </p>
           <div class="flex flex-col md:flex-row justify-center gap-4 pb-8">
-            <img src="https://i.ibb.co/xtVrv9b0/The-witch-of-cibetan-storm.gif" alt="elementCard" class="rounded-lg place-self-center object-cover h-max">
-            <img src="https://i.ibb.co/4Rs4YYq7/The-witch-of-cibetan-fireball.gif" alt="spell Card" class="rounded-lg place-self-center object-cover h-max">
+            <img src="/images/projects/the-witch-of-cibetan/the-witch-of-cibetan-storm.gif" alt="elementCard" class="rounded-lg place-self-center object-cover h-max">
+            <img src="/images/projects/the-witch-of-cibetan/the-witch-of-cibetan-fireball.gif" alt="spell Card" class="rounded-lg place-self-center object-cover h-max">
           </div>
         </div>
 

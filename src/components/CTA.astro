@@ -1,8 +1,7 @@
 ---
 // import the Image component and the image
 import { Image } from 'astro:assets';
-import darkImage from "../assets/myimage.png"; 
-import lightImage from "../assets/myimage.png"; 
+import portrait from "../assets/myimage.png";
 const title = "I'm a game developer exploring VR and AR.";
 const body = "I have 2 years of professional experience in the game industry, collaborating with teams to publish indie titles. Currently, I'm studying game programming with a focus on immersive technologies. My goal is to push the boundaries of VR and AR, creating innovative and memorable experiences for players."
 ---
@@ -10,9 +9,9 @@ const body = "I have 2 years of professional experience in the game industry, co
     <div class="gap-8 items-center py-8 px-4 mx-auto max-w-screen-xl xl:gap-16 md:grid md:grid-cols-2 sm:py-16 lg:px-6">
         <div class="h-96 overflow-hidden">
   <Image
-    src={lightImage}
-    alt="A description of my image."
-    class="w-full h-full object-cover object-center dark:hidden border-solid border-2"
+    src={portrait}
+    alt="Zem Li"
+    class="w-full h-full object-cover object-center border-solid border-2"
   />
 </div>
         <!-- <img class="w-full dark:hidden border-solid border-2" src="https://flowbite.s3.amazonaws.com/blocks/marketing-ui/cta/cta-dashboard-mockup.svg" alt="dashboard image">

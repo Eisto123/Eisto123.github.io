@@ -38,7 +38,7 @@
       "about": "An XR fantasy exploration game that seamlessly switches between AR and VR. Players use hand tracking to sail a paper boat inside its world in VR, restoring balance by collecting eleme ntal stones.",
       "type": "Unity, C#, XR, Hand Tracking, AR/VR",
       "repo": "https://github.com/Eisto123/The_Magic_Boat",
-      "image": "https://i.postimg.cc/SsSxMvrN/9-11.gif"
+      "image": "/images/projects/the-magic-boat/cover.gif"
     },
     {
       "projectTitle": "Puppy in Home",
@@ -46,7 +46,7 @@
       "about": "Puppy in Home is a virtual reality (VR) game that blends puzzle solving with emotional storytelling",
       "type": "Unity, VR, C#, Immersive Game",
       "repo": "https://github.com/Eisto123/MazeBall_VR",
-      "image": "https://i.ibb.co/Z6HDxksj/puppy-In-Home.gif"
+      "image": "/images/projects/puppy-in-home/cover.gif"
     },
     {
       "projectTitle": "Virtual pets",
@@ -54,7 +54,7 @@
       "about": "This is an AR project running in Meta Quest. Players can interact with the virtual pet using their real hand.",
       "type": "Unity, C#, AI, Meta Quest MR",
       "repo": "https://github.com/Eisto123/PetProject",
-      "image": "https://i.ibb.co/5X2Sn2N6/virtual-pet.gif"
+      "image": "/images/projects/virtual-pets/cover.gif"
     },
     {
       "projectTitle": "Help! Bubble!",
@@ -62,7 +62,7 @@
       "about": "Help! Bubble is a 2D platformer game where Mentos collide with Coke. Play as a Shachiku in a stylistic bar, and have fun with the bubbles!",
       "type": "Unity, C#, Platformer, Game Jam, Team work",
       "repo": "https://github.com/PeihengCai/ColaXMentos",
-      "image": "https://i.ibb.co/fdtTrv8T/Help-Bubble.gif"
+      "image": "/images/projects/help-bubble/cover.gif"
     },
     {
       "projectTitle": "The Witch of Cibetan",
@@ -70,7 +70,7 @@
       "about": "This a magic battle game. Player can combine element in anyway they want, and cast the combined spell to knock enemy off!",
       "type": "Unity, C#, Card Game",
       "repo": "https://github.com/Eisto123/The-Witch-of-Cibetan",
-      "image": "https://i.ibb.co/sdYjPPqG/The-witch-of-cibetan.gif"
+      "image": "/images/projects/the-witch-of-cibetan/cover.gif"
     }
   ],
   "professional": [
@@ -79,21 +79,21 @@
       "href": "../project/MoPT",
       "about": "VR simulation training application designed to teach and reinforce the procedural steps of IV cannulation through immersive virtual reality",
       "type": "VR, Training, Unity",
-      "image": "https://i.ibb.co/0Vm73tXq/2025-08-05-153440.png"
+      "image": "/images/projects/mopt/cover.png"
     },
     {
       "projectTitle": "HAAK",
       "href": "../project/HAAK",
       "about": "HAAK is a platformer Metroidvania game with a Chinese post-apocalyptic aesthetic. It has more than 1 million downloads all mobile platform.",
       "type": "MeroidVania, Unity, Mobile Game",
-      "image": "https://i.ibb.co/FbWHVr41/banner1280x720.png"
+      "image": "/images/projects/haak/cover.png"
     },
     {
       "projectTitle": "Imortal Record",
       "href": "../project/ImortalRecord",
       "about": "Imortal Record is a deck-building game that takes place in a Chinese Xianxia setting. It uniquely combines deck building with self-cultivation, resulting in a one-of-a-kind gaming experience.",
       "type": "DBG, Unity, Mobile Game",
-      "image": "https://i.ibb.co/tPwzVLFf/1-1920x1080.jpg"
+      "image": "/images/projects/imortal-record/cover.jpg"
     }
   ]
 }
